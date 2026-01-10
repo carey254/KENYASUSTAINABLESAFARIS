@@ -111,25 +111,6 @@ const gallery = [
 </a>
 
           </div>
-          
-          <div class="hero-features">
-            <div class="feature">
-              <i class="fas fa-mountain"></i>
-              <span>Mountain Adventures</span>
-            </div>
-            <div class="feature">
-              <i class="fas fa-paw"></i>
-              <span>Wildlife Safaris</span>
-            </div>
-            <div class="feature">
-              <i class="fas fa-umbrella-beach"></i>
-              <span>Beach Getaways</span>
-            </div>
-            <div class="feature">
-              <i class="fas fa-utensils"></i>
-              <span>Cultural Experiences</span>
-            </div>
-          </div>
         </div>
         
         <!-- Right Side - Single Image Slider -->
@@ -203,8 +184,8 @@ const gallery = [
     <section class="about-experts">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">About Us</span>
-          <h2 class="section-title">We are the African Travel Experts</h2>
+          <span class="section-tag"></span>
+          <h2 class="section-title">We are the Kenya's Travel Experts</h2>
           <div class="section-divider">
             <span></span>
             <i class="fas fa-leaf"></i>
@@ -358,74 +339,6 @@ const gallery = [
       </div>
     </section>
 
-    <!-- Modern Footer -->
-    <footer class="modern-footer">
-      <div class="footer-container">
-        <!-- Company Info -->
-        <div class="footer-section">
-          <h3 class="footer-logo">Sustainable Tourism</h3>
-          <p class="footer-tagline">Creating unforgettable Kenyan experiences with a positive impact on communities and wildlife.</p>
-          <div class="social-links">
-            <a href="#" class="social-icon" aria-label="Instagram">
-              <i class="fab fa-instagram"></i>
-            </a>
-            <a href="#" class="social-icon" aria-label="Facebook">
-              <i class="fab fa-facebook-f"></i>
-            </a>
-            <a href="#" class="social-icon" aria-label="WhatsApp">
-              <i class="fab fa-whatsapp"></i>
-            </a>
-            <a href="#" class="social-icon" aria-label="Twitter">
-              <i class="fab fa-twitter"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Quick Links -->
-        <div class="footer-section">
-          <h4 class="footer-heading">Quick Links</h4>
-          <ul class="footer-links">
-            <li><router-link to="/">Home</router-link></li>
-            <li><router-link to="/about">About Us</router-link></li>
-            <li><router-link to="/itineraries">Itineraries</router-link></li>
-            <li><router-link to="/contact">Contact</router-link></li>
-            <li><a href="#">Blog</a></li>
-          </ul>
-        </div>
-
-        <!-- Contact Info -->
-        <div class="footer-section">
-          <h4 class="footer-heading">Contact Us</h4>
-          <div class="contact-info">
-            <p><i class="fas fa-envelope"></i> info@sustainabletourism.com</p>
-            <p><i class="fas fa-phone"></i> +254 700 000000</p>
-            <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
-          </div>
-        </div>
-
-        <!-- Newsletter -->
-        <div class="footer-section">
-          <h4 class="footer-heading">Newsletter</h4>
-          <p>Subscribe for travel tips and exclusive offers</p>
-          <form class="newsletter-form">
-            <input type="email" placeholder="Your email address" required>
-            <button type="submit">Subscribe</button>
-          </form>
-        </div>
-      </div>
-
-      <!-- Copyright -->
-      <div class="footer-bottom">
-        <div class="container">
-          <p>&copy; {{ new Date().getFullYear() }} Sustainable Tourism. All rights reserved.</p>
-          <div class="legal-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
-            <a href="#">Cookie Policy</a>
-          </div>
-        </div>
-      </div>
-    </footer>
   </main>
 </template>
 
@@ -922,8 +835,7 @@ const gallery = [
     align-items: center;
     padding: 40px 0 50px;
     background-color: #f8f9fa;
-    margin-top: 120px; /* Increased space for fixed header */
-    padding-top: 20px; /* Added top padding */
+    padding-top: 100px; /* Increased from 60px to 80px */
   }
   
   .hero-container {
@@ -1507,39 +1419,6 @@ const gallery = [
   .cta-button.secondary:hover {
     background: rgba(255, 255, 255, 0.1);
     transform: translateY(-2px);
-  }
-  
-  .hero-features {
-    display: flex;
-    justify-content: center;
-    gap: 3rem;
-    margin-top: 4rem;
-    flex-wrap: wrap;
-  }
-  
-  .feature {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(5px);
-    padding: 0.75rem 1.5rem;
-    border-radius: 50px;
-    transition: all 0.3s ease;
-  }
-  
-  .feature:hover {
-    background: rgba(255, 255, 255, 0.2);
-    transform: translateY(-3px);
-  }
-  
-  .feature-icon {
-    font-size: 1.5rem;
-  }
-  
-  .feature-text {
-    font-weight: 500;
-    font-size: 0.95rem;
   }
   
   .scroll-indicator {

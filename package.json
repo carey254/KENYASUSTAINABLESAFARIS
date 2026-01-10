@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@types/gsap": "^1.20.2",
+    "animated-number-vue": "^1.0.0",
+    "aos": "^2.3.4",
+    "gsap": "^3.14.2"
+  }
+}
